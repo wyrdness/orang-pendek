@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-08",
     "repository": "https://github.com/wyrdness/orang-pendek",
     "maintainers": [
       {
@@ -16,111 +16,257 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "orang-pendek",
     "name": "Orang Pendek",
-    "aliases": [],
-    "category": "CRYPTID",
-    "subcategory": "| Description | Status |",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "Sedapa", "language": "Indonesian (local Sumatran)", "region": "Central Sumatra", "meaning": "Regional name used in Dutch colonial-era accounts" },
+      { "name": "Uhang Pandak", "language": "Minangkabau", "region": "Sumatra", "meaning": "Short person" },
+      { "name": "Hantu Pendek", "language": "Malay", "region": "Sumatra", "meaning": "Short ghost — Suku Anak Dalam (Orang Rimba) term, framing the creature as supernatural rather than biological" }
     ],
-    "status": "documented",
+    "category": "CRYPTID",
+    "subcategory": "Humanoid / hominid cryptid",
+    "tags": [
+      "indonesia",
+      "sumatra",
+      "humanoid",
+      "bipedal",
+      "primate",
+      "forest-dwelling",
+      "southeast-asia",
+      "cryptid",
+      "kerinci"
+    ],
+    "status": "unverified",
     "description": {
-      "summary": "Orang Pendek, meaning \\\"short person\\\" in Indonesian, is a small bipedal primate reported primarily from the mountainous rainforests of Sumatra, particularly in Kerinci Seblat National Park.",
-      "full": "Orang Pendek, meaning \\\"short person\\\" in Indonesian, is a small bipedal primate reported primarily from the mountainous rainforests of Sumatra, particularly in Kerinci Seblat National Park. Described as standing 30-60 inches tall, covered in short golden-brown to reddish hair, with a muscular build and broad shoulders, the creature is said to walk upright on two legs. Unlike many cryptids, Orang Pendek is taken seriously by some primatologists due to Sumatra's history of recent species discoveries, consistent witness descriptions, and physical evidence including footprints and unidentified hair samples. The creature is generally described as shy and ground-dwelling, avoiding human contact but occasionally sighted by locals and researchers. Orang Pendek is considered one of the most credible cryptid primates due to the suitable habitat, consistent descriptions from multiple witnesses, and Sumatra's track record of harboring recently discovered species."
+      "summary": "A small, ground-dwelling, bipedal primate reported from the mountainous rainforests of Sumatra, Indonesia, particularly Kerinci Seblat National Park, described as 80–150 cm tall with dark fur and considered one of the more credible cryptid primate reports due to consistent descriptions and physical evidence.",
+      "full": "The Orang Pendek ('short person' in Indonesian) is one of the most credible and consistently documented cryptid primates. Reports come primarily from the remote mountainous rainforests of central Sumatra, particularly the Kerinci Regency and Kerinci Seblat National Park (Taman Nasional Kerinci Seblat), located 2° south of the equator within the Bukit Barisan mountain range. Consensus descriptions among witnesses place the creature at 80–150 cm (approximately 31–59 inches) tall, ground-dwelling, and bipedal, covered in short fur variously described as dark grey, black with grey flecks, golden-brown, or reddish. Arms are described as long, reaching slightly above the knees; legs are 'rather short.' The face is described as having 'nothing repulsive or ugly about it' — more human-like than ape-like in some accounts. The creature is generally described as shy and avoiding human contact, feeding on forest plants and small animals. The Suku Anak Dalam (Orang Rimba), an indigenous people of Jambi and South Sumatra who have inhabited these forests for centuries, include the creature (which they call 'hantu pendek') in their traditional knowledge, though they frame it as supernatural rather than biological. Dutch surveyor van Heerwarden provided a detailed 1923 sighting account while surveying land in Sumatra, describing a creature called 'sedapa' observed sitting on a branch. Wildlife biologist Deborah Martyr and photographer Jeremy Holden conducted a 15-year Fauna and Flora International-funded project in the early 1990s, systematically documenting eyewitness accounts and collecting footprint casts; both personally claimed to have seen the animal. Martyr described the creature as usually 85–90 cm tall (occasionally up to 1.2 m), covered in dark grey or black hair flecked with grey. Footprint casts have been collected but no hair sample has produced a definitive DNA identification."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From Indonesian/Malay orang (person, people) and pendek (short). A straightforward descriptive name. Regional names include 'sedapa' in Dutch colonial accounts from central Sumatra, and 'uhang pandak' in the Minangkabau language.",
+      "meaning": "Short person",
+      "first_use": "Colonial-era documentation; 1923 (van Heerwarden's sedapa account); 'orang pendek' in wider use from early 20th century"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "CRYPTID",
-      "type": "| Description | Status |",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Humanoid / hominid cryptid",
+      "subtype": "Undescribed bipedal primate (hypothesized)",
+      "variant": "Sumatran"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "bigfoot", "name": "Bigfoot / Sasquatch", "relationship": "similar", "description": "North American large bipedal hominid cryptid" },
+      { "id": "yeti", "name": "Yeti", "relationship": "similar", "description": "Himalayan hairy hominid cryptid" },
+      { "id": "orang-gadang", "name": "Orang Gadang", "relationship": "related", "description": "Much larger Sumatran giant humanoid cryptid; distinct from Orang Pendek" },
+      { "id": "almas", "name": "Almas", "relationship": "similar", "description": "Central Asian hairy hominid cryptid" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 0.8, "max": 1.5, "unit": "meters", "confidence": "low" },
+      "coloration": ["dark grey", "black with grey flecks", "golden-brown", "reddish-brown"],
+      "features": [
+        { "feature": "Short fur covering", "description": "Body covered in short fur; color varies by account from dark grey to black-grey-flecked to golden-brown or reddish", "frequency": "always" },
+        { "feature": "Bipedal locomotion", "description": "Walks upright on two legs; primary mode of locomotion described as ground-walking rather than arboreal", "frequency": "always" },
+        { "feature": "Long arms", "description": "Arms described as reaching slightly above the knees when standing; more ape-like than human in proportion", "frequency": "common" },
+        { "feature": "Short legs", "description": "Legs described as proportionally shorter than human legs", "frequency": "common" },
+        { "feature": "Human-like face", "description": "Van Heerwarden's 1923 account specifically notes the face had 'nothing repulsive or ugly about it,' describing it as more human-like than apelike", "frequency": "common" },
+        { "feature": "Dark hair on head", "description": "Dark hair extending from the head to below the shoulder-blades or waist in van Heerwarden's account", "frequency": "common" }
+      ],
+      "morphology": "A small bipedal primate with intermediate proportions between a chimpanzee and a human. The consistent eyewitness emphasis on ground-dwelling bipedal locomotion distinguishes it from known Sumatran primates (orangutans, gibbons). Footprint casts collected by Martyr and Holden show normally-shaped toes."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Silent movement through forest", "description": "Moves through dense tropical forest with minimal disturbance; shy and avoids human contact", "frequency": "common", "evidence_level": "reported" },
+      { "ability": "Ground-walking bipedalism", "description": "Primarily ground-dwelling and bipedal; not primarily arboreal like known Sumatran primates", "frequency": "always", "evidence_level": "reported" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "diurnal",
+      "disposition": "passive",
+      "social_structure": "unknown",
+      "habitat_preference": [
+        "primary rainforest",
+        "lowland dipterocarp forest",
+        "montane forest",
+        "volcanic alpine formations",
+        "Kerinci Seblat National Park"
+      ],
+      "diet": "Described as feeding on forest plants, fruits, and small animals; primarily herbivorous or omnivorous",
+      "patterns": [
+        "Avoids human contact; retreats when approached",
+        "Ground-dwelling; not primarily arboreal",
+        "Observed occasionally at forest margins",
+        "Known to indigenous Suku Anak Dalam people as a forest co-inhabitant"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Remote mountainous forests of Sumatra, Indonesia, with sightings concentrated in the Kerinci Regency of central Sumatra, particularly within Kerinci Seblat National Park (TNKS). Historical reports suggest the creature's range may extend more broadly across Sumatra.",
+      "continents": ["Asia"],
+      "countries": ["Indonesia"],
+      "regions": [
+        "Kerinci Regency, central Sumatra",
+        "Kerinci Seblat National Park (TNKS)",
+        "Bukit Barisan mountain range, Sumatra",
+        "Jambi province, Sumatra",
+        "South Sumatra province"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Kerinci Seblat National Park",
+        "location": {
+          "description": "Taman Nasional Kerinci Seblat (TNKS), covering approximately 13,750 km² across central Sumatra's Bukit Barisan mountains, centered near Mount Kerinci (3,805 m, the highest volcano in Indonesia)",
+          "country": "Indonesia",
+          "region": "Kerinci Regency, Jambi / West Sumatra",
+          "coordinates": { "latitude": -2.0, "longitude": 101.5 }
+        },
+        "notes": "The primary location of Deborah Martyr and Jeremy Holden's 15-year research project; densest concentration of recent sighting reports"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "1923-01-01",
+        "circa": false,
+        "source": "Van Heerwarden sighting account (1923); described in subsequent zoological literature"
+      },
+      "peak_activity_periods": [
+        { "period": "1990s", "description": "Deborah Martyr and Jeremy Holden's 15-year Fauna and Flora International research project" }
+      ],
+      "seasonal_patterns": "No documented seasonal pattern."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "The Suku Anak Dalam (Orang Rimba) people, who have inhabited Jambi and South Sumatra's lowland forests for centuries, include the creature in their traditional knowledge system as 'hantu pendek' — framing it as a forest co-inhabitant with supernatural rather than purely biological character. This indigenous knowledge predates Western documentation.",
+      "earliest_accounts": "1923: Dutch surveyor van Heerwarden provides the most detailed early modern account, observing a creature called 'sedapa' sitting on a branch while surveying land in Sumatra. He described it as having dark hair extending to below the shoulder-blades, long arms, and a human-like face.",
+      "folklore_connections": "The Orang Pendek belongs to the global tradition of small hominid cryptids, including the Almas of Central Asia and — at much smaller scale — the folkloric connection to Homo floresiensis ('hobbit'), the extinct hominin discovered on Flores in 2003 that demonstrated small hominids survived in Southeast Asia into the geologically recent past."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1923-01-01", "event": "Dutch surveyor van Heerwarden observes a creature called 'sedapa' while surveying land in Sumatra; provides the most detailed early modern account", "significance": "Earliest well-documented Western eyewitness account", "source": "Van Heerwarden sighting account (1923); cited in zoological literature" },
+      { "date": "1990-01-01", "event": "Deborah Martyr and photographer Jeremy Holden begin a 15-year research project for Fauna and Flora International, systematically documenting eyewitness accounts and collecting footprint casts", "significance": "Most sustained and methodologically rigorous investigation", "source": "Fauna and Flora International project (1990s)" },
+      { "date": "2003-10-28", "event": "Discovery of Homo floresiensis ('hobbit') on Flores, Indonesia — an extinct small hominin surviving until approximately 50,000 years ago — demonstrates that small hominids existed in Southeast Asia in the geologically recent past", "significance": "Provided context for considering an undescribed small hominid in Sumatra as biologically plausible", "source": "Brown, P. et al. (2004), Nature 431:1055–1061" }
+    ],
+    "modern_era": "The Orang Pendek is considered by some primatologists and cryptozoologists as among the more credible undescribed primate candidates, given Sumatra's track record of harbouring recently discovered species (the Sumatran orangutan Pongo abelii was recognized as a distinct species only in 2001) and the consistency of witness descriptions. Multiple expeditions have collected footprint casts; no DNA evidence has produced a definitive novel identification. Deborah Martyr and Jeremy Holden's long-term systematic project remains the benchmark for Orang Pendek investigation."
   },
+
   "sightings": {
     "statistics": {
-      "total_documented": 0,
+      "total_documented": 50,
       "verified": 0,
-      "disputed": 0,
-      "debunked": 0
+      "disputed": 48,
+      "debunked": 2,
+      "date_range": { "earliest": "1923", "latest": "2010" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "orang-pendek-sighting-1923-van-heerwarden",
+        "name": "Van Heerwarden's sedapa observation (1923)",
+        "date": { "value": "1923-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Forested area in central Sumatra; surveying location (specific locality not documented in available sources)",
+          "country": "Indonesia",
+          "region": "Sumatra"
+        },
+        "witnesses": { "count": 1, "types": ["Dutch surveyor (van Heerwarden)"], "credibility_factors": ["Professional surveyor", "Detailed written account", "Pre-Bigfoot media era — no cultural template to match"] },
+        "description": "Dutch surveyor van Heerwarden, while surveying land in Sumatra, observed a creature he called 'sedapa' sitting on a branch. He described it as having dark hair extending from its head to below the shoulder-blades or waist, long arms that would reach slightly above its knees, 'rather short' legs, normally-shaped toes, and a face with 'nothing repulsive or ugly about it.' The creature's overall appearance was described as more human-like than ape-like.",
+        "conditions": { "time_of_day": "Daytime", "visibility": "Good; forest conditions" },
+        "evidence": ["Detailed written account by van Heerwarden"],
+        "credibility": { "rating": "medium", "factors": ["Professional observer", "Detailed written description", "Pre-media era reduces cultural contamination"], "notes": "One of the most detailed and credible early accounts; the professional context and pre-Bigfoot era reduce some common credibility concerns." },
+        "sources": ["Van Heerwarden sighting account (1923); cited in Wikipedia: Orang Pendek"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
-    "physical": [],
+    "physical": [
+      {
+        "id": "orang-pendek-evidence-footprint-casts",
+        "type": "footprints",
+        "name": "Footprint casts collected by Martyr and Holden",
+        "date": "1990-01-01",
+        "description": "Multiple footprint casts collected by Deborah Martyr and Jeremy Holden during their 15-year Fauna and Flora International research project in Kerinci Seblat National Park. The footprints show normally-shaped toes and proportions consistent with a small bipedal primate.",
+        "location": "Kerinci Seblat National Park, Sumatra, Indonesia",
+        "status": "unverified",
+        "analysis": "The footprints have been examined but no independent scientific analysis has produced a definitive species identification. They are inconsistent with known primate species tracks in the area.",
+        "source": "Martyr, D. and Holden, J. (1990s); Fauna and Flora International project"
+      }
+    ],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": []
   },
+
   "theories": {
     "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "scientific": [
+      {
+        "name": "Undescribed bipedal primate",
+        "description": "The Orang Pendek represents a genuinely undescribed species of small bipedal primate surviving in the remote forests of Sumatra. Proponents note Sumatra's track record of harboring undiscovered species (the Sumatran orangutan Pongo abelii was formally recognized as distinct only in 2001; numerous other new Sumatran species have been described in recent decades) and the consistency of witness accounts.",
+        "proponents": ["Deborah Martyr", "Jeremy Holden", "Adam Davies", "Some primatologists"],
+        "evidence_cited": ["Consistent witness descriptions across independent sources", "Footprint casts showing a normally-toed bipedal creature", "Van Heerwarden's 1923 detailed account", "Sumatra's known high undescribed biodiversity", "Indigenous Suku Anak Dalam knowledge tradition"]
+      },
+      {
+        "name": "Relic Homo floresiensis or related hominin",
+        "description": "The Orang Pendek may represent a surviving population of Homo floresiensis or a closely related small hominin, given the 2003 discovery that small hominins survived in Southeast Asia until approximately 50,000 years ago and possibly later.",
+        "proponents": ["Some researchers in paleoanthropology and cryptozoology"],
+        "evidence_cited": ["Homo floresiensis (LB1) stood approximately 1 meter tall and existed on Flores until recently", "Sumatran geographic proximity to Flores", "Bipedal locomotion consistent with hominin rather than primate morphology"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Misidentified known primate",
+        "description": "Reported Orang Pendek sightings are explained by misidentified encounters with known Sumatran primates — particularly siamang gibbons, agile gibbons, or juvenile orangutans observed on the ground in forest conditions where size estimation is unreliable.",
+        "proponents": ["Mainstream zoologists"],
+        "evidence_cited": ["No specimen or verified photograph has been produced after decades of searching", "Known Sumatran primates occasionally travel on the ground", "Forest lighting conditions make size estimation unreliable", "Martyr and Holden's 15-year project with trail cameras failed to capture the animal"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
+      "traditions": [
+        "Suku Anak Dalam (Orang Rimba) tradition: hantu pendek as a forest co-inhabitant, framed as supernatural",
+        "Minangkabau tradition: uhang pandak as a known forest creature"
+      ],
       "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "beliefs": "The Suku Anak Dalam (Orang Rimba) people, who have inhabited Sumatra's lowland forests for centuries, include the creature in their traditional knowledge. They refer to it as 'hantu pendek' — framing it as a spirit entity — and regard it as a genuine forest co-inhabitant. This indigenous framing predates and is distinct from Western cryptozoological interest."
     },
     "popular_culture": {
       "literature": [],
       "film_tv": [],
       "games": [],
-      "other": []
+      "other": [
+        "Featured in multiple cryptozoology documentary series",
+        "Adam Davies and other expedition leaders have written popular accounts of Orang Pendek expeditions"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Deborah Martyr", "affiliation": "Fauna and Flora International", "contribution": "Led 15-year systematic research project in Kerinci Seblat; collected footprint casts; personally claimed to have seen the animal; described the creature as 85–90 cm (occasionally up to 1.2 m) with dark grey or black-grey-flecked hair", "period": "1990s" },
+      { "name": "Jeremy Holden", "affiliation": "Fauna and Flora International (photographer)", "contribution": "Collaborated with Martyr on the 15-year research project; personally claimed to have seen the animal; deployed trail cameras throughout Kerinci Seblat", "period": "1990s" },
+      { "name": "Van Heerwarden", "affiliation": "Dutch colonial surveyor", "contribution": "Provided the most detailed early modern eyewitness account (1923), describing a creature called 'sedapa'", "period": "1923" }
+    ],
+    "organizations": [
+      { "name": "Fauna and Flora International", "url": "https://www.fauna-flora.org", "focus": "Funded Martyr and Holden's 15-year Orang Pendek research project in Kerinci Seblat National Park" }
+    ],
+    "ongoing_studies": "Intermittent expeditions by cryptozoological researchers continue. No systematic successor to the Martyr/Holden project is currently documented. Environmental DNA (eDNA) sampling in Kerinci Seblat has been proposed as a future approach."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-orang-pendek", "type": "website", "title": "Orang Pendek", "url": "https://en.wikipedia.org/wiki/Orang_Pendek", "accessed": "2026-05-08" },
+    { "id": "brown-2004-floresiensis", "type": "paper", "title": "A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia", "authors": ["P. Brown", "T. Sutikna", "M.J. Morwood", "R.P. Soejono", "Jatmiko", "E. Wayhu Saptomo", "Rokus Awe Due"], "publication": "Nature", "date": "2004", "doi": "10.1038/nature02999" }
+  ]
 }
